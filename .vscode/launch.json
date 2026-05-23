@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Movil2}",
+            "name": "Debug Movil2",
+            "target": "Movil2",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Movil2"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Movil2}",
+            "name": "Release Movil2",
+            "target": "Movil2",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Movil2"
+        }
+    ]
+}

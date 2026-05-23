@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\primary.swiftdeps"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Espacio.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Espacio.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Espacio.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Espacio~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Espacio.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Espacio.dia"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Parqueo.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Parqueo.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Parqueo.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Parqueo~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Parqueo.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Parqueo.dia"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\ReporteParqueo.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\ReporteParqueo.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\ReporteParqueo.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\ReporteParqueo~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\ReporteParqueo.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\ReporteParqueo.dia"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\TicketParqueo.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\TicketParqueo.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\TicketParqueo.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\TicketParqueo~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\TicketParqueo.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\TicketParqueo.dia"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Vehiculo.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Vehiculo.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Vehiculo.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Vehiculo~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Vehiculo.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Vehiculo.dia"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\main.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\main.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\main.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\main~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\main.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\main.dia"
+  }
+}

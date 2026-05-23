@@ -1,0 +1,894 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.xctest",
+      "packagePath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2",
+      "productName" : "Movil2PackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+    "Movil2PackageDiscoveredTests"
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Movil2-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\sources",
+      "importPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Espacio.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Parqueo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\ReporteParqueo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\TicketParqueo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Vehiculo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version-6BA72777A78DDD6C.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "Movil2",
+      "moduleOutputPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2.swiftmodule",
+      "objects" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Espacio.swift.o",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Parqueo.swift.o",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\ReporteParqueo.swift.o",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\TicketParqueo.swift.o",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\Vehiculo.swift.o",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+        "-Onone",
+        "-enable-testing",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-static",
+        "-swift-version",
+        "6",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "movil2"
+      ],
+      "outputFileMapPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Espacio.swift",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Parqueo.swift",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\ReporteParqueo.swift",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\TicketParqueo.swift",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Vehiculo.swift",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\main.swift"
+      ],
+      "tempsPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.Movil2PackageDiscoveredTests-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\sources",
+      "importPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\Movil2Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\all-discovered-tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version-6BA72777A78DDD6C.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2Tests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "Movil2PackageDiscoveredTests",
+      "moduleOutputPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2PackageDiscoveredTests.swiftmodule",
+      "objects" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\Movil2Tests.swift.o",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\all-discovered-tests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\include\\Movil2PackageDiscoveredTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "movil2"
+      ],
+      "outputFileMapPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2PackageDiscoveredTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\Movil2Tests.swift",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\all-discovered-tests.swift"
+      ],
+      "tempsPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.Movil2PackageTests-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\sources",
+      "importPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.derived\\runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version-6BA72777A78DDD6C.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2Tests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2PackageDiscoveredTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "Movil2PackageTests",
+      "moduleOutputPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2PackageTests.swiftmodule",
+      "objects" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\include\\Movil2PackageTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "movil2"
+      ],
+      "outputFileMapPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2PackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.derived\\runner.swift"
+      ],
+      "tempsPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.Movil2Tests-x86_64-unknown-windows-msvc-debug.module" : {
+      "executable" : "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "fileList" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\sources",
+      "importPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\Tests\\Movil2Tests\\Movil2Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version-6BA72777A78DDD6C.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "Movil2Tests",
+      "moduleOutputPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2Tests.swiftmodule",
+      "objects" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\Movil2Tests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-windows-msvc",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-static",
+        "-swift-version",
+        "6",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+        "-libc",
+        "MD",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-I",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+        "-L",
+        "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+        "-use-ld=lld",
+        "-g",
+        "-use-ld=lld",
+        "-Xcc",
+        "-D_MT",
+        "-Xcc",
+        "-D_DLL",
+        "-Xcc",
+        "-Xclang",
+        "-Xcc",
+        "--dependent-lib=msvcrt",
+        "-Xcc",
+        "-gdwarf",
+        "-package-name",
+        "movil2"
+      ],
+      "outputFileMapPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules\\Movil2Tests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\Tests\\Movil2Tests\\Movil2Tests.swift"
+      ],
+      "tempsPath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Movil2" : [
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "Movil2",
+      "-package-name",
+      "movil2",
+      "-c",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Espacio.swift",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Parqueo.swift",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\ReporteParqueo.swift",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\TicketParqueo.swift",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Vehiculo.swift",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\main.swift",
+      "-I",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+      "-Onone",
+      "-enable-testing",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-static",
+      "-swift-version",
+      "6",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "movil2",
+      "-driver-use-frontend-path",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe"
+    ],
+    "Movil2PackageDiscoveredTests" : [
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "Movil2PackageDiscoveredTests",
+      "-package-name",
+      "movil2",
+      "-c",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\Movil2Tests.swift",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\all-discovered-tests.swift",
+      "-I",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\include\\Movil2PackageDiscoveredTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "movil2",
+      "-driver-use-frontend-path",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe"
+    ],
+    "Movil2PackageTests" : [
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "Movil2PackageTests",
+      "-package-name",
+      "movil2",
+      "-c",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.derived\\runner.swift",
+      "-I",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\include\\Movil2PackageTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "movil2",
+      "-driver-use-frontend-path",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe"
+    ],
+    "Movil2Tests" : [
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe",
+      "-module-name",
+      "Movil2Tests",
+      "-package-name",
+      "movil2",
+      "-c",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\Tests\\Movil2Tests\\Movil2Tests.swift",
+      "-I",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Modules",
+      "-target",
+      "x86_64-unknown-windows-msvc",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\index\\store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-static",
+      "-swift-version",
+      "6",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\SDKs\\Windows.sdk\\",
+      "-libc",
+      "MD",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\XCTest-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-I",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows",
+      "-L",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Platforms\\6.3.1\\Windows.platform\\Developer\\Library\\Testing-6.3.1\\usr\\lib\\swift\\windows\\x86_64",
+      "-use-ld=lld",
+      "-g",
+      "-use-ld=lld",
+      "-Xcc",
+      "-D_MT",
+      "-Xcc",
+      "-D_DLL",
+      "-Xcc",
+      "-Xclang",
+      "-Xcc",
+      "--dependent-lib=msvcrt",
+      "-Xcc",
+      "-gdwarf",
+      "-package-name",
+      "movil2",
+      "-driver-use-frontend-path",
+      "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Movil2" : [
+
+    ],
+    "Movil2PackageDiscoveredTests" : [
+      "Movil2Tests",
+      "Movil2"
+    ],
+    "Movil2PackageTests" : [
+      "Movil2PackageDiscoveredTests",
+      "Movil2Tests",
+      "Movil2"
+    ],
+    "Movil2Tests" : [
+      "Movil2"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Espacio.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Parqueo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\ReporteParqueo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\TicketParqueo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\Vehiculo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\ProyectoParqueo\\main.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2.build\\sources"
+    },
+    "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\Movil2Tests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.derived\\all-discovered-tests.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageDiscoveredTests.build\\sources"
+    },
+    "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.derived\\runner.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2PackageTests.build\\sources"
+    },
+    "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\Tests\\Movil2Tests\\Movil2Tests.swift"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\sources"
+    },
+    "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version-6BA72777A78DDD6C.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "C:\\Users\\angel\\AppData\\Local\\Programs\\Swift\\Toolchains\\6.3.1+Asserts\\usr\\bin\\swiftc.exe"
+        }
+      ],
+      "outputFilePath" : "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\index-build\\x86_64-unknown-windows-msvc\\debug\\swift-version-6BA72777A78DDD6C.txt"
+    }
+  }
+}

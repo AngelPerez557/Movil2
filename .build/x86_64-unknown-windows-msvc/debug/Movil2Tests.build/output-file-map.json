@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\primary.swiftdeps"
+  },
+  "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\Tests\\Movil2Tests\\Movil2Tests.swift": {
+    "dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\Movil2Tests.d",
+    "object": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\Movil2Tests.swift.o",
+    "swiftmodule": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\Movil2Tests~partial.swiftmodule",
+    "swift-dependencies": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\Movil2Tests.swiftdeps",
+    "diagnostics": "C:\\Users\\angel\\Documents\\UTH\\Parcial2-2026\\Movil2\\.build\\x86_64-unknown-windows-msvc\\debug\\Movil2Tests.build\\Movil2Tests.dia"
+  }
+}
